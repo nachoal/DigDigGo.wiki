@@ -65,9 +65,3 @@ There will be just one level that generates obstacles randomly and moves indefin
 * moved and fixed the level to have more space 
 * work on the art assets for the 8bit theme
 * Add high scores 
-
-### Week 4 (7/28 - 8/1/2014) - _finishing core gameplay_
-* Add music and sound effects to the game
-* make a leaderboard 
-* unlockable characters ¿? 
-
